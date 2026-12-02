@@ -6,9 +6,9 @@ import { external } from "@/components/ui/links";
 import { EnquiryForm } from "@/components/sections/EnquiryForm";
 
 /**
- * On white, one wide block in two parts. On the left a slate panel with a faint blueprint grid: the label, title and
+ * On warm stone, one wide block in two parts. On the left a slate panel with a faint blueprint grid: the label, title and
  * text, then at its bottom the office's address, phone, e-mail and hours two by two (terracotta icons in squares, thin
- * lines above them). On the right, on warm stone, the form's title and the quote form; from 1024px up both parts are
+ * lines above them). On the right, on white, the form's title and the quote form; from 1024px up both parts are
  * as tall as the form.
  * Phones: the slate panel (the details one per row), then the form.
  */
@@ -16,7 +16,7 @@ export const ContactSection = ({ data, form, company }: { data?: ContactData; fo
   if (!data) return null;
 
   return (
-    <section id={data.id} className={`bg-[var(--color-bg-main)] ${scrollMargin} ${sectionSpace} ${sidePadding}`}>
+    <section id={data.id} className={`bg-[var(--color-bg-stone)] ${scrollMargin} ${sectionSpace} ${sidePadding}`}>
       <div className="mx-auto grid max-w-[44rem] lg:max-w-none lg:grid-cols-[50rem_1fr]">
         <div className="relative isolate flex flex-col overflow-hidden bg-[var(--color-slate)] p-6 sm:p-10 lg:px-[4.4rem] lg:py-[4rem]">
           <div
@@ -54,7 +54,7 @@ export const ContactSection = ({ data, form, company }: { data?: ContactData; fo
           </ul>
         </div>
 
-        <div data-reveal className="min-w-0 bg-[var(--color-bg-stone)] p-6 sm:p-10 lg:px-[5rem] lg:py-[4.8rem]">
+        <div data-reveal className="min-w-0 bg-[var(--color-white)] p-6 sm:p-10 lg:px-[5rem] lg:py-[4.8rem]">
           <h3 className="font-display text-[1.45rem] font-semibold text-[var(--color-ink)] [font-stretch:110%] lg:text-[2.6rem]">{data.form.title}</h3>
           <span aria-hidden="true" className="mt-3 block h-[3px] w-12 bg-[var(--color-terracotta)] lg:mt-[1.2rem] lg:h-[0.25rem] lg:w-[4.4rem]" />
           {form && <EnquiryForm data={form} />}

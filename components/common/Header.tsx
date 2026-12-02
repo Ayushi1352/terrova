@@ -6,7 +6,6 @@ import type { CompanyData, HeaderData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { buttonArrow, buttonClass } from "@/components/ui/buttonStyles";
-import { pad } from "@/components/ui/text";
 import { sectionId, useActiveSection } from "@/components/ui/useActiveSection";
 
 /**
@@ -14,7 +13,7 @@ import { sectionId, useActiveSection } from "@/components/ui/useActiveSection";
  * menu opens) it turns see-through slate under a blur and gets compact. The links are white; the current section's
  * link is fully white with a terracotta bar under it. On the contact section (which has the "Contact Us" button
  * instead of a link) no link is marked and the button gets a light ring.
- * Phones and tablets get a menu button that opens the links, numbered, in a slate panel under the bar.
+ * Phones and tablets get a menu button that opens the links in a slate panel under the bar.
  */
 export const Header = ({ data, company }: { data?: HeaderData; company: CompanyData }) => {
   // the button's section is watched too, so reaching it clears the last link's mark instead of keeping it
@@ -125,7 +124,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
       >
         <div className="min-h-0 overflow-y-auto">
           <ul className="grid px-4 py-3 sm:grid-cols-2 sm:gap-x-8 sm:px-6 sm:py-5 md:px-8">
-            {data.navLinks.map((link, index) => {
+            {data.navLinks.map((link) => {
               const current = sectionId(link.url) === active;
               return (
                 <li key={link.id}>
@@ -137,7 +136,6 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
                       current ? "text-[var(--color-terracotta-light)]" : "text-[var(--color-white)]"
                     }`}
                   >
-                    <span className="font-sans text-[0.75rem] font-bold text-[var(--color-white-60)]">{pad(index + 1)}</span>
                     {link.label}
                     <Icon name="TbArrowUpRight" className="ml-auto size-5 text-[var(--color-white-60)] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" strokeWidth={1.8} />
                   </a>

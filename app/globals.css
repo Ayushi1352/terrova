@@ -34,7 +34,7 @@
 
   /* Backgrounds and borders */
   --color-bg-main: #ffffff;
-  /* warm stone: the services and why-us bands, the review cards and the form panel */
+  /* warm stone: the services, why-us and contact bands and the review cards */
   --color-bg-stone: #f3efe9;
   /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
   --color-bg-backdrop: #e4dfd7;
@@ -51,6 +51,8 @@
   /* the hero photo's shade: strong on the left and at the bottom behind the text, light at the top right */
   --color-hero-shade: rgba(18, 26, 31, 0.88);
   --color-hero-shade-soft: rgba(18, 26, 31, 0.25);
+  /* phones and tablets: the text covers the whole photo, so the shade stays strong all the way up */
+  --color-hero-shade-mid: rgba(18, 26, 31, 0.7);
   /* the header once the page scrolls (see-through slate under a blur) */
   --color-header: rgba(18, 26, 31, 0.92);
   /* the dark fade at the bottom of the project photos, under their names */

@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { HeroData } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 import { SectionLabel } from "@/components/ui/SectionHeading";
-import { sidePadding } from "@/components/ui/sectionSpace";
+import { sectionSpaceBottom, sidePadding } from "@/components/ui/sectionSpace";
 import { buttonArrow, buttonClass, buttonSize, outlineButtonClass } from "@/components/ui/buttonStyles";
 
 /**
@@ -10,7 +10,8 @@ import { buttonArrow, buttonClass, buttonSize, outlineButtonClass } from "@/comp
  * the bottom (behind the text) and the transparent header. Thin light column lines run down the photo like a
  * structural grid. On the left the label, the wide three-line title (the middle line in terracotta), the text and two
  * buttons; along the bottom the three figures, split by thin lines.
- * Phones and tablets: the same, stacked, with the figures in three columns under the buttons.
+ * Phones and tablets: the same, stacked, under a stronger shade (the text covers the whole photo), with the figures
+ * in three columns under the buttons; each figure's label is two short lines, so the three end level.
  */
 export const HeroSection = ({ data }: { data?: HeroData }) => {
   if (!data) return null;
@@ -20,7 +21,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
       <Image src={data.image} alt={data.imageAlt} fill preload quality={90} sizes="100vw" className="-z-20 object-cover object-[60%_50%]" />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--color-hero-shade),transparent_60%),linear-gradient(to_right,var(--color-hero-shade),var(--color-hero-shade-soft)_75%)] max-lg:bg-[linear-gradient(to_top,var(--color-hero-shade),var(--color-hero-shade-soft))]"
+        className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--color-hero-shade),transparent_60%),linear-gradient(to_right,var(--color-hero-shade),var(--color-hero-shade-soft)_75%)] max-lg:bg-[linear-gradient(to_top,var(--color-hero-shade),var(--color-hero-shade-mid))]"
       />
       {/* the column grid: thin lines down the photo, lined up with the content's edges and thirds */}
       <div aria-hidden="true" className={`absolute inset-0 -z-10 hidden justify-between lg:flex ${sidePadding}`}>
@@ -53,11 +54,11 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
       </div>
 
       {/* the figures along the bottom, over the darkest part of the shade */}
-      <div className={sidePadding}>
+      <div className={`${sectionSpaceBottom} ${sidePadding}`}>
         <dl data-reveal className="grid grid-cols-3 border-t border-[var(--color-white-15)] lg:border-t-[0.0625rem]">
           {data.stats.map((stat) => (
-            <div key={stat.id} className="flex flex-col gap-1 border-l border-[var(--color-white-15)] py-5 pl-3 first:border-l-0 first:pl-0 sm:py-6 sm:pl-6 lg:flex-row lg:items-center lg:gap-[1.6rem] lg:border-l-[0.0625rem] lg:py-[2.6rem] lg:pl-[3rem]">
-              <dt className="order-2 font-sans text-[0.72rem] font-semibold uppercase leading-snug tracking-[0.1em] text-[var(--color-white-75)] sm:text-[0.8rem] lg:max-w-[12rem] lg:text-[1.05rem] lg:tracking-[0.16em]">
+            <div key={stat.id} className="flex flex-col gap-1 border-l border-[var(--color-white-15)] pl-3 pt-5 first:border-l-0 first:pl-0 sm:pl-6 sm:pt-6 lg:flex-row lg:items-center lg:gap-[1.6rem] lg:border-l-[0.0625rem] lg:pl-[3rem] lg:pt-[2.6rem]">
+              <dt className="order-2 font-sans text-[0.72rem] font-semibold uppercase leading-snug tracking-[0.06em] text-[var(--color-white-75)] sm:text-[0.8rem] sm:tracking-[0.1em] lg:max-w-[12rem] lg:text-[1.05rem] lg:tracking-[0.16em]">
                 {stat.label}
               </dt>
               <dd className="order-1 font-display text-[1.7rem] font-bold leading-none text-[var(--color-white)] [font-stretch:112%] sm:text-[2.3rem] lg:text-[4.4rem]">{stat.value}</dd>
