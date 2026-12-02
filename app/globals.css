@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: Arial, sans-serif;
+  --font-display: Arial, sans-serif;
+
+  /* Terrova theme: deep slate and warm stone with fired terracotta */
+  /* Deep slate (the hero, the header, the contact panel) and the darker footer */
+  --color-slate: #1b252c;
+  --color-slate-deep: #121a1f;
+  /* a lighter slate for cards and lines on the dark bands */
+  --color-slate-soft: #26333b;
+  --color-slate-line: #34434c;
+  /* titles on light backgrounds */
+  --color-ink: #172026;
+  /* Terracotta (buttons, highlighted title words, icons), deeper on hover, lighter on dark backgrounds */
+  --color-terracotta: #b4532f;
+  --color-terracotta-deep: #9a4425;
+  --color-terracotta-light: #e09572;
+  --color-terracotta-soft: #f7e9e1;
+
+  /* Text */
+  --color-text: #3f4b52;
+  --color-text-soft: #55626a;
+  --color-text-muted: #657077;
+  --color-white: #ffffff;
+  --color-white-90: rgba(255, 255, 255, 0.9);
+  --color-white-75: rgba(255, 255, 255, 0.75);
+  --color-white-60: rgba(255, 255, 255, 0.6);
+  --color-white-15: rgba(255, 255, 255, 0.15);
+  --color-white-8: rgba(255, 255, 255, 0.08);
+
+  /* Backgrounds and borders */
+  --color-bg-main: #ffffff;
+  /* warm stone: the services and why-us bands, the review cards and the form panel */
+  --color-bg-stone: #f3efe9;
+  /* Shown on both sides of the page when the screen is wider than 1920px (or the browser is zoomed out). */
+  --color-bg-backdrop: #e4dfd7;
+  --color-border: #e5dfd6;
+  --color-border-strong: #cfc7bb;
+
+  /* Shadows and overlays */
+  --color-shadow-strong: rgba(18, 26, 31, 0.32);
+  --color-overlay: rgba(18, 26, 31, 0.55);
+  /* the glow under the terracotta buttons */
+  --color-shadow-terracotta: rgba(180, 83, 47, 0.5);
+  /* the terracotta ring around a form field in focus */
+  --color-terracotta-ring: rgba(180, 83, 47, 0.2);
+  /* the hero photo's shade: strong on the left and at the bottom behind the text, light at the top right */
+  --color-hero-shade: rgba(18, 26, 31, 0.88);
+  --color-hero-shade-soft: rgba(18, 26, 31, 0.25);
+  /* the header once the page scrolls (see-through slate under a blur) */
+  --color-header: rgba(18, 26, 31, 0.92);
+  /* the dark fade at the bottom of the project photos, under their names */
+  --color-photo-fade: rgba(18, 26, 31, 0.9);
+  --color-photo-fade-soft: rgba(18, 26, 31, 0.15);
+}
+
+/* Services and projects: the chosen service, or the cards of the chosen category, fade and rise in */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

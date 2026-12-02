@@ -1,0 +1,593 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-manrope)",
+        "display": "var(--font-archivo)"
+      }
+    },
+    "metadata": {
+      "title": "Terrova Build | Architecture, Construction & Turnkey Homes",
+      "description": "Terrova designs and builds homes, villas and commercial spaces: architecture, structural engineering, construction and interiors delivered by one accountable team.",
+      "lang": "en"
+    },
+    "company": {
+      "logo": "/images/terrova-logo.png",
+      "logoAlt": "Terrova Design & Build",
+      "logoWidth": 807,
+      "logoHeight": 135,
+      "contactItems": [
+        {
+          "id": "address",
+          "icon": "TbMapPin",
+          "title": "Head Office",
+          "lines": [
+            "123 Main Street,",
+            "New York, NY 10001"
+          ],
+          "url": "https://www.google.com/maps/search/?api=1&query=123+Main+Street+New+York+NY+10001"
+        },
+        {
+          "id": "phone",
+          "icon": "TbPhone",
+          "title": "Call Us",
+          "lines": [
+            "+1 0000000000"
+          ],
+          "url": "tel:+10000000000"
+        },
+        {
+          "id": "email",
+          "icon": "TbMail",
+          "title": "Email Us",
+          "lines": [
+            "info@xyz.com"
+          ],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "hours",
+          "icon": "TbClock",
+          "title": "Office Hours",
+          "lines": [
+            "Mon – Sat, 9:00 AM – 6:30 PM"
+          ]
+        }
+      ]
+    },
+    "Footer": {
+      "description": "Architects, engineers and site crews under one roof, designing and building homes and workplaces that stand firm for generations.",
+      "socialLabel": "Follow Terrova",
+      "socialLinks": [
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "linkedin",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
+      ],
+      "linkGroups": [
+        {
+          "id": "quick-links",
+          "title": "Quick Links",
+          "linkIds": [
+            "home",
+            "about",
+            "services",
+            "projects"
+          ]
+        },
+        {
+          "id": "explore",
+          "title": "Explore",
+          "linkIds": [
+            "why-us",
+            "testimonials",
+            "#contact"
+          ]
+        }
+      ],
+      "contactTitle": "Get in Touch",
+      "contactIds": [
+        "address",
+        "phone",
+        "email"
+      ],
+      "copyrightText": "© {year} Terrova Build. All Rights Reserved. Powered by {poweredBy}.",
+      "poweredBy": {
+        "label": "Lestow",
+        "url": "https://lestow.com/"
+      }
+    }
+  },
+  "categories": {
+    "Construction": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "ConstructionHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Terrova Build — back to top",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about",
+                  "label": "About",
+                  "url": "#about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "projects",
+                  "label": "Projects",
+                  "url": "#projects"
+                },
+                {
+                  "id": "why-us",
+                  "label": "Why Choose Us",
+                  "url": "#why-us"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                }
+              ],
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main",
+              "mobileNavLabel": "Mobile",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "ConstructionHero1": {
+              "id": "home",
+              "label": "Architecture · Engineering · Construction",
+              "titleTop": "Built on",
+              "titleAccent": "solid ground,",
+              "titleEnd": "made to last.",
+              "description": "From the first sketch to the final key, Terrova designs, engineers and builds homes, villas and workplaces with one team and one fixed timeline.",
+              "primaryButton": {
+                "text": "Get a Free Quote",
+                "url": "#contact"
+              },
+              "secondaryButton": {
+                "text": "Explore Projects",
+                "url": "#projects"
+              },
+              "stats": [
+                {
+                  "id": "projects",
+                  "value": "350+",
+                  "label": "Projects delivered"
+                },
+                {
+                  "id": "years",
+                  "value": "18",
+                  "label": "Years of building"
+                },
+                {
+                  "id": "on-time",
+                  "value": "96%",
+                  "label": "Handed over on time"
+                }
+              ],
+              "image": "/images/hero-dusk-residence.webp",
+              "imageAlt": "A modern two-storey house at dusk with warm lights glowing behind large glass walls and a tall gum tree over the lawn"
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "ConstructionAbout1": {
+              "id": "about",
+              "label": "About Terrova",
+              "titleTop": "A builder with",
+              "titleAccent": "an architect’s eye",
+              "description": "Terrova began as a two-person drafting studio and grew into a full design-and-build firm. Our architects, structural engineers and site crews work side by side, so every detail on the drawing is the detail you get on site.",
+              "points": [
+                "Licensed architects and engineers in-house",
+                "Fixed-price contracts, no hidden extras",
+                "Weekly photo updates from every site",
+                "Structural warranty on every build"
+              ],
+              "badge": {
+                "value": "18+",
+                "label": "Years designing\n& building"
+              },
+              "buttonText": "Our Services",
+              "buttonUrl": "#services",
+              "primaryImage": "/images/about-cedar-facade.webp",
+              "primaryImageAlt": "A modern house with a cedar-clad upper storey, white render, large windows and a neat front lawn",
+              "secondaryImage": "/images/about-welding-detail.webp",
+              "secondaryImageAlt": "A welder in gloves cutting a steel column, with bright sparks flying around the joint"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "ConstructionServices1": {
+              "id": "services",
+              "label": "What We Do",
+              "titleTop": "Every stage,",
+              "titleAccent": "one accountable team",
+              "description": "Choose a single service or hand us the whole project. Either way you get one project lead, one contract and one clear schedule.",
+              "tabsLabel": "Our services",
+              "items": [
+                {
+                  "id": "architecture",
+                  "icon": "TbBuildingSkyscraper",
+                  "title": "Architecture",
+                  "text": "Homes, villas and offices planned around your plot, the sun path and the way you live, with 3D views before anything is built.",
+                  "points": [
+                    "Site study & concept design",
+                    "3D views & walkthroughs",
+                    "Permit drawings & approvals"
+                  ],
+                  "image": "/images/service-architecture.webp",
+                  "imageAlt": "A modern house at dusk with a dark panelled upper floor over a lit glass entrance and a wall of vertical timber slats"
+                },
+                {
+                  "id": "construction",
+                  "icon": "TbCrane",
+                  "title": "Construction",
+                  "text": "Our own site crews build from the foundation up, with an engineer on site daily and quality checks at every stage.",
+                  "points": [
+                    "Foundations & RCC structure",
+                    "Masonry, roofing & services",
+                    "Daily engineer supervision"
+                  ],
+                  "image": "/images/service-construction.webp",
+                  "imageAlt": "Workers in orange safety vests and helmets laying steel reinforcement on a concrete slab, seen from above"
+                },
+                {
+                  "id": "interiors",
+                  "icon": "TbArmchair2",
+                  "title": "Interiors",
+                  "text": "Kitchens, wardrobes, lighting and finishes designed together with the building, so the inside fits it perfectly.",
+                  "points": [
+                    "Layouts & material boards",
+                    "Modular kitchens & joinery",
+                    "Lighting & final styling"
+                  ],
+                  "image": "/images/service-interiors.webp",
+                  "imageAlt": "A bedroom with a deep grey wall, an upholstered white bed, a brass chandelier and a city view through tall curtains"
+                },
+                {
+                  "id": "renovation",
+                  "icon": "TbHammer",
+                  "title": "Renovation",
+                  "text": "Extensions, new floors and complete makeovers of older buildings, planned so you can keep living or working nearby.",
+                  "points": [
+                    "Structural checks & repairs",
+                    "Extensions & added floors",
+                    "Facade & interior makeovers"
+                  ],
+                  "image": "/images/service-renovation.webp",
+                  "imageAlt": "A carpenter in a helmet and safety vest measuring a timber beam on a workbench inside a large building"
+                }
+              ]
+            }
+          }
+        },
+        "Projects": {
+          "variants": {
+            "ConstructionProjects1": {
+              "id": "projects",
+              "label": "Selected Work",
+              "titleTop": "Projects that",
+              "titleAccent": "speak for us",
+              "description": "A few recent homes, workplaces and interiors, each designed, engineered and built by our own team.",
+              "allText": "All Projects",
+              "filtersLabel": "Show projects by type",
+              "items": [
+                {
+                  "id": "poolside-villa",
+                  "category": "Residential",
+                  "title": "Poolside Villa",
+                  "location": "Goa",
+                  "year": "2025",
+                  "area": "6,200 sq ft",
+                  "image": "/images/project-poolside-villa.webp",
+                  "imageAlt": "A white two-storey villa with stone cladding, wide glass doors and a long pool in front"
+                },
+                {
+                  "id": "studio-office",
+                  "category": "Commercial",
+                  "title": "Northlight Studio Office",
+                  "location": "Bengaluru",
+                  "year": "2025",
+                  "area": "14,000 sq ft",
+                  "image": "/images/project-studio-office.webp",
+                  "imageAlt": "An office floor with full-height steel windows, a concrete ceiling and a long meeting table under black pendants"
+                },
+                {
+                  "id": "slate-bathroom",
+                  "category": "Interiors",
+                  "title": "Slate Spa Bathroom",
+                  "location": "Pune",
+                  "year": "2024",
+                  "area": "Villa interiors",
+                  "image": "/images/project-slate-bathroom.webp",
+                  "imageAlt": "A dark slate bathroom with a freestanding white tub, a glass shower and a long clerestory window"
+                },
+                {
+                  "id": "glass-pavilion",
+                  "category": "Residential",
+                  "title": "Glass Pavilion House",
+                  "location": "Alibaug",
+                  "year": "2024",
+                  "area": "4,500 sq ft",
+                  "image": "/images/project-glass-pavilion.webp",
+                  "imageAlt": "A single-storey house with a thin flat roof, glass walls on all sides and a pool reflecting the living room"
+                },
+                {
+                  "id": "brick-residences",
+                  "category": "Commercial",
+                  "title": "Brickline Residences",
+                  "location": "Hyderabad",
+                  "year": "2023",
+                  "area": "48 apartments",
+                  "image": "/images/project-brick-residences.webp",
+                  "imageAlt": "A dark brick apartment block with glass balconies and yellow window panels against a blue sky"
+                },
+                {
+                  "id": "monochrome-kitchen",
+                  "category": "Interiors",
+                  "title": "Monochrome Kitchen",
+                  "location": "Mumbai",
+                  "year": "2023",
+                  "area": "Apartment refit",
+                  "image": "/images/project-monochrome-kitchen.webp",
+                  "imageAlt": "A white kitchen with black pendant lights, steel appliances, a breakfast island and two black stools"
+                }
+              ]
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "ConstructionWhy1": {
+              "id": "why-us",
+              "label": "Why Choose Us",
+              "titleTop": "Why owners",
+              "titleAccent": "build with Terrova",
+              "description": "Building is the biggest investment most people make. We keep it calm, transparent and on schedule.",
+              "items": [
+                {
+                  "id": "fixed-price",
+                  "icon": "TbReceipt2",
+                  "title": "Fixed, Transparent Pricing",
+                  "text": "A detailed quote before work starts and no surprise bills along the way."
+                },
+                {
+                  "id": "one-team",
+                  "icon": "TbUsersGroup",
+                  "title": "One Team, One Contract",
+                  "text": "Architects, engineers and builders who already work together, not subcontractors."
+                },
+                {
+                  "id": "on-time",
+                  "icon": "TbCalendarCheck",
+                  "title": "Deadlines We Keep",
+                  "text": "A written schedule with milestones, and 96% of our projects handed over on time."
+                },
+                {
+                  "id": "safety",
+                  "icon": "TbHelmet",
+                  "title": "Safe, Clean Sites",
+                  "text": "Trained crews, daily safety checks and a site that is tidied every evening."
+                }
+              ],
+              "image": "/images/why-earthworks.webp",
+              "imageAlt": "Excavators and a bulldozer levelling terraced earth on a large building site, seen from above",
+              "badge": {
+                "icon": "TbShieldCheck",
+                "value": "10-Year",
+                "label": "Structural warranty"
+              }
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "ConstructionTestimonials1": {
+              "id": "testimonials",
+              "label": "Client Stories",
+              "titleTop": "Trusted by",
+              "titleAccent": "our clients",
+              "rating": 4.9,
+              "ratingText": "Average rating from 200+ clients",
+              "ratingLabel": "{stars} out of 5 stars",
+              "previousLabel": "Previous reviews",
+              "nextLabel": "Next reviews",
+              "items": [
+                {
+                  "id": "arjun",
+                  "quote": "Terrova handled everything, from the soil test to the last light fitting. The villa was finished two weeks early and looks exactly like the 3D views we approved.",
+                  "name": "Arjun Malhotra",
+                  "role": "Villa owner",
+                  "project": "Terrace Villa, Goa",
+                  "stars": 5,
+                  "image": "/images/review-terrace-villa.webp",
+                  "imageAlt": "A white villa with glass balconies and a pool with a curved water feature in front"
+                },
+                {
+                  "id": "meera",
+                  "quote": "We had built once before and it was stressful. This time we had one contact, a fixed price and photos every week. It felt like someone was always looking after our home.",
+                  "name": "Meera Iyer",
+                  "role": "Homeowner",
+                  "project": "Family home, Chennai",
+                  "stars": 5,
+                  "image": "/images/review-evening-home.webp",
+                  "imageAlt": "A modern family house at sunset with warm lights beside the front door and a garden path"
+                },
+                {
+                  "id": "kabir",
+                  "quote": "The floating staircase was the hardest part of our design and their engineers made it work without a single compromise. The finish quality is outstanding.",
+                  "name": "Kabir Sethi",
+                  "role": "Homeowner",
+                  "project": "Glass House, Lonavala",
+                  "stars": 5,
+                  "image": "/images/review-floating-stair.webp",
+                  "imageAlt": "A floating timber staircase beside full-height glass walls looking out to a pool"
+                },
+                {
+                  "id": "ritu",
+                  "quote": "Our new office floor was delivered on the promised date while the rest of the building stayed open. Clean, quiet and very professional work.",
+                  "name": "Ritu Agarwal",
+                  "role": "Operations head",
+                  "project": "Office fit-out, Gurugram",
+                  "stars": 5,
+                  "image": "/images/review-office-floor.webp",
+                  "imageAlt": "A long, bright office corridor with glass meeting rooms, a pale floor and a dark blue wall"
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "ConstructionContact1": {
+              "id": "contact",
+              "label": "Contact Us",
+              "titleTop": "Let’s build",
+              "titleAccent": "something solid",
+              "description": "Share a few details about your plot or project. An engineer will call you back within one working day.",
+              "info": {
+                "title": "Reach our office"
+              },
+              "form": {
+                "title": "Request a free quote"
+              }
+            }
+          }
+        },
+        "EnquiryForm": {
+          "variants": {
+            "ConstructionEnquiryForm1": {
+              "fields": {
+                "name": {
+                  "placeholder": "Full name *",
+                  "icon": "TbUser"
+                },
+                "phone": {
+                  "placeholder": "Phone *",
+                  "icon": "TbPhone"
+                },
+                "email": {
+                  "placeholder": "Email *",
+                  "icon": "TbMail"
+                },
+                "service": {
+                  "placeholder": "Service *",
+                  "icon": "TbLayoutGrid"
+                },
+                "budget": {
+                  "placeholder": "Budget",
+                  "icon": "TbWallet"
+                },
+                "message": {
+                  "placeholder": "Tell us about your plot or project (optional)",
+                  "icon": "TbMessage2"
+                }
+              },
+              "serviceOptions": [
+                "Architecture",
+                "Construction",
+                "Interiors",
+                "Renovation",
+                "Complete design & build"
+              ],
+              "budgetOptions": [
+                "Under $100k",
+                "$100k – $250k",
+                "$250k – $500k",
+                "Above $500k",
+                "Not sure yet"
+              ],
+              "button": "Send Request",
+              "sending": "Sending...",
+              "note": "We never share your details.",
+              "successTitle": "Thank you, {name}!",
+              "successTitleNoName": "Thank you!",
+              "success": "Your request has reached our office. An engineer will call you soon.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "ConstructionHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Hero",
+                  "component": "ConstructionHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "ConstructionAbout1"
+                },
+                {
+                  "key": "Services",
+                  "component": "ConstructionServices1"
+                },
+                {
+                  "key": "Projects",
+                  "component": "ConstructionProjects1"
+                },
+                {
+                  "key": "Why",
+                  "component": "ConstructionWhy1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "ConstructionTestimonials1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "ConstructionContact1"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
